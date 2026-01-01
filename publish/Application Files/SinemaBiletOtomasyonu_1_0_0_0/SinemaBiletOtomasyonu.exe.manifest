@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="SinemaBiletOtomasyonu.exe" version="1.0.0.0" publicKeyToken="8c63b77597167b02" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="SinemaBiletOtomasyonu" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="SinemaBiletOtomasyonu.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Bildirim Seçenekleri
+          Windows Kullanıcı Hesabı Denetimi düzeyini değiştirmek istiyorsanız,
+           requestedExecutionLevel düğümünü aşağıdakilerden biriyle değiştirin.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         Geriye dönük uyumluluk için Dosya ve Kayıt Defteri Sanallaştırması
+         kullanmak istiyorsanız, requestedExecutionLevel düğümünü silin.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="SinemaBiletOtomasyonu.exe" size="10672600">
+      <assemblyIdentity name="SinemaBiletOtomasyonu" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>yGjeIUKnDtaijovLd3xVAya9elcbz1QC2BqsuxiYT+A=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="System.Data.SQLite.dll" size="431792">
+      <assemblyIdentity name="System.Data.SQLite" version="1.0.118.0" publicKeyToken="DB937BC2D44FF139" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>mwWBsAMWHRYFQFq0riox4DvzKHZzwUj0odkCU6qtLDA=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="SinemaBiletOtomasyonu.exe.config" size="188">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>tFLFAFVpBxpU45DH/6HvstWyoLQBpHY+kqhZkSVO4ZE=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=BERKAYBEREKET\berka" issuerKeyHash="26ac2d6298fa84c97969ef5e8dd0c89ef2f61fd2" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>erZtACXuyGVTM0TIpfX6DLxWZjdKJiTjBCsRTpWdmFo=</DigestValue></Reference></SignedInfo><SignatureValue>Yo6lZDPYEqoDeLzECj5mEH2zM90hf9GtWyqpc1Pkq4RPbny+6CZOjPestIpW0lpC5DZXboPCsL+ws8yHYj3iwViN1e1uUqJBg6UCHODXn0ojQzsA4tpDAsKqj+mwo6aGyfPRQNIHnOY+mWSxdaSozSxTwxeEHyg0ZGC0EL7xs0M=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>rzNUfyDOJUUI7ZgDXoQ8tC3mxbEK6ZuhSj2bQlM5/ZoBxkA1AtFqd1e+Rfyhp/sNoZG+zdaFcUqWUmNV1JIEE/lws4yLFGTY2V1mWydj7+xSPb6Bp5KtiUyhcVCr2y4WendU85SHAy3IGYr5t0sxVxAzXVtMp89GLZum0F5+dhE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="5a989d954e112b04e324264a376656bc0cfaf5a5c844335365c8ee25006db67a" Description="" Url=""><as:assemblyIdentity name="SinemaBiletOtomasyonu.exe" version="1.0.0.0" publicKeyToken="8c63b77597167b02" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=BERKAYBEREKET\berka</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>JPdlPNXrtHO2prW1ZLLu+CdTzaDRqt/TcvEeQR1I/Jw=</DigestValue></Reference></SignedInfo><SignatureValue>cuRhwUMosxBWYI4dvR8s5yLx2XhASMLknkdOiCRllaoBGTIm72GRP+84LczwwhPsXE9zNWgybaby8j2usLTQRk3bVGgsN+QqXwrPwZuuD5CgbpLGmeUpkFB2X99euetXlixnS0Ch4EM5Pq4sCKS0jGCDQpCbYkZsXtrhSQgKls0=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>rzNUfyDOJUUI7ZgDXoQ8tC3mxbEK6ZuhSj2bQlM5/ZoBxkA1AtFqd1e+Rfyhp/sNoZG+zdaFcUqWUmNV1JIEE/lws4yLFGTY2V1mWydj7+xSPb6Bp5KtiUyhcVCr2y4WendU85SHAy3IGYr5t0sxVxAzXVtMp89GLZum0F5+dhE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB5TCCAU6gAwIBAgIQble7931nEY9Mz12ispv1PzANBgkqhkiG9w0BAQsFADAxMS8wLQYDVQQDHiYAQgBFAFIASwBBAFkAQgBFAFIARQBLAEUAVABcAGIAZQByAGsAYTAeFw0yNjAxMDExMDExNDZaFw0yNzAxMDExNjExNDZaMDExLzAtBgNVBAMeJgBCAEUAUgBLAEEAWQBCAEUAUgBFAEsARQBUAFwAYgBlAHIAawBhMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCvM1R/IM4lRQjtmANehDy0LebFsQrpm6FKPZtCUzn9mgHGQDUC0Wp3V75F/KGn+w2hkb7N1oVxSpZSY1XUkgQT+XCzjIsUZNjZXWZbJ2Pv7FI9voGnkq2JTKFxUKvbLhZ6d1TzlIcDLcgZivm3SzFXEDNdW0ynz0Ytm6bQXn52EQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBADkvcCk0pPXhaFViehPPMpSL5Vthku055NEeKbwtprCvAc6++N4443N9Ookl0cERt4ulCZjtNtWSbVoXWmu6acso0KfBuz4RrxPXpIkzZpWRznOXdvznOOFhKfs1zspNSyQSUgDO2kkB3xWXqkL1M0+Y09UDbWi+bCLtmxBf//7R</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
